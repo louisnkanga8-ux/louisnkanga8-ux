@@ -2,9 +2,9 @@
   <img src="assets/banniere.svg" alt="Louis Nkanga, alias LouisTheDev. J'imagine des idées et j'en fais des projets réels." width="100%">
 </p>
 
-# 👋 Bienvenue, moi c'est Louis !
+# </>Welcome, je suis Louis.</>
 
-Ravi de vous voir ici 😊 Je suis un passionné d'informatique qui imagine et transforme des idées en projets réels.
+Je suis un passionné d'informatique qui imagine et transforme des idées en projets réels.
 
 - 🎓 Étudiant à l'**Université Catholique du Congo**
 - 📍 Kinshasa, République démocratique du Congo
