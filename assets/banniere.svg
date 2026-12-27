@@ -1,26 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-labelledby="t d">
   <title id="t">Louis Nkanga, LouisTheDev</title>
-  <desc id="d">Des carrés colorés dispersés s'assemblent en une grille : des idées qui deviennent des projets réels.</desc>
+  <desc id="d">Un programme à gauche, et le site qu'il produit à droite.</desc>
   <style>
     text { font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
-    .c { transform-box: fill-box; transform-origin: center; animation: assembler 1.6s cubic-bezier(.2,.8,.2,1) both; }
-    @keyframes assembler { from { transform: translate(var(--x), var(--y)) rotate(var(--r)); opacity: .25; } }
-    @media (prefers-reduced-motion: reduce) { .c { animation: none; } }
+    .m { font-family: ui-monospace, Consolas, "SF Mono", Menlo, "Liberation Mono", monospace; }
+    .a { animation: venir .5s ease-out both; }
+    @keyframes venir { from { opacity: 0; transform: translateY(8px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect width="1000" height="320" rx="20" fill="#0D1117"/>
-  <text x="60" y="98" font-size="30" font-weight="600" fill="#54C5F8">LouisTheDev</text>
-  <text x="56" y="178" font-size="82" font-weight="800" fill="#F0F6FC">Louis Nkanga</text>
-  <text x="60" y="232" font-size="30" fill="#C9D1D9">J'imagine des idées et j'en fais</text>
-  <text x="60" y="270" font-size="30" fill="#C9D1D9">des projets réels.</text>
-  <g>
-    <rect class="c" style="--x:-90px;--y:-60px;--r:-50deg;animation-delay:.05s" x="706" y="52" width="66" height="66" rx="12" fill="#E34F26"/>
-    <rect class="c" style="--x:20px;--y:-110px;--r:35deg;animation-delay:.2s" x="782" y="52" width="66" height="66" rx="12" fill="#F7DF1E"/>
-    <rect class="c" style="--x:100px;--y:-50px;--r:60deg;animation-delay:.1s" x="858" y="52" width="66" height="66" rx="12" fill="#06B6D4"/>
-    <rect class="c" style="--x:-120px;--y:30px;--r:40deg;animation-delay:.3s" x="706" y="128" width="66" height="66" rx="12" fill="#777BB4"/>
-    <rect class="c" style="--x:-30px;--y:90px;--r:-70deg;animation-delay:.15s" x="782" y="128" width="66" height="66" rx="12" fill="#F0F6FC"/>
-    <rect class="c" style="--x:110px;--y:20px;--r:-35deg;animation-delay:.25s" x="858" y="128" width="66" height="66" rx="12" fill="#3776AB"/>
-    <rect class="c" style="--x:-80px;--y:80px;--r:55deg;animation-delay:.2s" x="706" y="204" width="66" height="66" rx="12" fill="#44B78B"/>
-    <rect class="c" style="--x:30px;--y:110px;--r:-45deg;animation-delay:.05s" x="782" y="204" width="66" height="66" rx="12" fill="#1572B6"/>
-    <rect class="c" style="--x:90px;--y:70px;--r:50deg;animation-delay:.3s" x="858" y="204" width="66" height="66" rx="12" fill="#ED8B00"/>
+  <defs><clipPath id="cadre"><rect width="1000" height="320" rx="20"/></clipPath></defs>
+  <g clip-path="url(#cadre)">
+    <rect width="1000" height="320" fill="#0D1117"/>
+    <rect x="36" y="32" width="452" height="256" rx="14" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+    <text class="m a" style="animation-delay:0.20s" x="62" y="76" font-size="25" xml:space="preserve"><tspan fill="#FF7B72">const </tspan><tspan fill="#E6EDF3">louis</tspan><tspan fill="#E6EDF3"> = {</tspan></text>
+    <text class="m a" style="animation-delay:0.55s" x="62" y="114" font-size="25" xml:space="preserve"><tspan fill="#7EE787">  nom</tspan><tspan fill="#E6EDF3">: </tspan><tspan fill="#A5D6FF">"Louis Nkanga"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+    <text class="m a" style="animation-delay:0.90s" x="62" y="152" font-size="25" xml:space="preserve"><tspan fill="#7EE787">  ville</tspan><tspan fill="#E6EDF3">: </tspan><tspan fill="#A5D6FF">"Kinshasa"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+    <text class="m a" style="animation-delay:1.25s" x="62" y="190" font-size="25" xml:space="preserve"><tspan fill="#7EE787">  passion</tspan><tspan fill="#E6EDF3">: </tspan><tspan fill="#A5D6FF">"créer"</tspan></text>
+    <text class="m a" style="animation-delay:1.60s" x="62" y="228" font-size="25" xml:space="preserve"><tspan fill="#E6EDF3">};</tspan></text>
+    <text class="m a" style="animation-delay:1.95s" x="62" y="266" font-size="25" xml:space="preserve"><tspan fill="#E6EDF3">louis.</tspan><tspan fill="#D2A8FF">realiser</tspan><tspan fill="#E6EDF3">(idee);</tspan></text>
+    <path class="a" style="animation-delay:2.3s" d="M506 160h26m-11-11 11 11-11 11" fill="none" stroke="#F7DF1E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="550" y="32" width="414" height="256" rx="14" fill="#F0F6FC"/>
+    <path d="M550 74V46a14 14 0 0 1 14-14h386a14 14 0 0 1 14 14v28z" fill="#D0D7DE"/>
+    <rect x="566" y="43" width="250" height="20" rx="10" fill="#F0F6FC"/>
+    <text class="a" style="animation-delay:2.5s" x="576" y="134" font-size="50" font-weight="800" fill="#0D1117">Louis Nkanga</text>
+    <text class="a" style="animation-delay:2.7s" x="578" y="172" font-size="25" fill="#424A53">Des idées aux projets réels</text>
+    <rect class="a" style="animation-delay:2.90s" x="578" y="200" width="80" height="62" rx="10" fill="#E34F26"/>
+    <rect class="a" style="animation-delay:3.02s" x="670" y="200" width="80" height="62" rx="10" fill="#F7DF1E"/>
+    <rect class="a" style="animation-delay:3.14s" x="762" y="200" width="80" height="62" rx="10" fill="#06B6D4"/>
+    <rect class="a" style="animation-delay:3.26s" x="854" y="200" width="80" height="62" rx="10" fill="#777BB4"/>
   </g>
 </svg>
